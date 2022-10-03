@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TM6Setup", "TM6Setup\TM6Setup.vdproj", "{F43470ED-2B6D-437A-8B32-00D1D3500DBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F43470ED-2B6D-437A-8B32-00D1D3500DBA}.Debug|Default.ActiveCfg = Debug
+		{F43470ED-2B6D-437A-8B32-00D1D3500DBA}.Debug|Default.Build.0 = Debug
+		{F43470ED-2B6D-437A-8B32-00D1D3500DBA}.Release|Default.ActiveCfg = Release
+		{F43470ED-2B6D-437A-8B32-00D1D3500DBA}.Release|Default.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
