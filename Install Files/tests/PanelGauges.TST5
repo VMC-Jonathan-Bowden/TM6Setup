@@ -1,0 +1,101 @@
+TestDesigner Version 5.0.83.0 - Last Saved: (2020-09-21 at 1:43 PM)
+
+[Properties]
+TestName=
+
+
+[Style]  NUMERICDISPLAY<|>Large Values<|>5<|>21<|>Arial<|>14<|><|>Arial<|>22<|><|>Arial<|>12<|><|>Arial<|>10<|>BOLD<|>Arial<|>10<|><|>0xC0C0C0<|>1<|>1<|>30<|>0xFFFFFF<|>0x008000<|>0x00<|>2<|>0x00C000<|>0x800000<|>0xFF0000<|>0xFF0000<|>0x00<|>0x00<|>1<|>2<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+[Style]  NUMERICDISPLAY<|>Small Displays<|>5<|>21<|>Arial<|>11<|><|>Arial<|>18<|><|>Arial<|>12<|><|>Arial<|>10<|>BOLD<|>Arial<|>10<|><|>0xC0C0C0<|>1<|>1<|>24<|>0xFFFFFF<|>0x008000<|>0x00<|>2<|>0x00C000<|>0x800000<|>0xFF0000<|>0xFF0000<|>0x00<|>0x00<|>1<|>2<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+
+
+[Step]
+Index=GP0
+Title=Gauge Panel Global
+UpdateRate=40
+Enabled=YES
+
+
+[Object] TEXTBOX
+Border=10,120,450,130
+Title=PROTOTYPE
+Scroll=NO
+Update=NO
+Style=(default)
+Field=
+Field=
+
+
+
+[Object] NUMERICDISPLAY
+Border=50,125,200,120
+Title=Value
+TestpointIndex=
+Style=Large Values
+Equation=PROTOTYPE
+FilterValue=0
+Type=STANDARD
+Precision=1
+
+
+
+[Object] NUMERICDISPLAY
+Border=255,125,100,60
+Title=RSSI
+TestpointIndex=
+Style=Small Displays
+Equation=PROTOTYPE.RSSI
+FilterValue=0
+Type=STANDARD
+Precision=0
+
+
+
+[Object] NUMERICDISPLAY
+Border=255,185,100,60
+Title=Battery
+TestpointIndex=
+Style=Small Displays
+Equation=PROTOTYPE.BATTERY
+FilterValue=0
+Type=STANDARD
+Precision=0
+Units=%
+
+
+
+[Object] NUMERICDISPLAY
+Border=355,125,100,60
+Title=Interval
+TestpointIndex=
+Style=Small Displays
+Equation=PROTOTYPE.INTERVAL
+FilterValue=0
+Type=STANDARD
+Precision=0
+
+
+
+[Object] NUMERICDISPLAY
+Border=355,185,100,60
+Title=Dropped
+TestpointIndex=
+Style=Small Displays
+Equation=PROTOTYPE.DROPPED
+FilterValue=0
+Type=STANDARD
+Precision=0
+
+
+
+[Object] BUTTON
+Border=585,375,100,45
+Variable=TM_PANEL_TEAMS_ACTIVE
+Style=(default)
+Type=TEXT
+DesiredState=NONE
+
+
+
+[StepEnd]
+
+

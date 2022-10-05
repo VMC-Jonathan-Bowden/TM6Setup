@@ -1,0 +1,708 @@
+<!DOCTYPE 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<HTML>
+<HEAD>
+<META content="TX_HTML32 10.1.201.500" name=GENERATOR>
+<style>
+body 
+{
+    text-align: center;
+}
+
+.pagebreak 
+{ 
+	page-break-before: always; 
+}
+
+.R_Main td
+{
+    max-width: 70px;
+    min-width: 70px;
+    border: 1px solid #808080;
+    padding: 2px 2px 2px 2px;
+    margin: 0;
+    white-space: normal;
+    min-height: 12px;
+}
+
+table.R_Main
+{
+    font-family: "Segoe UI", Tahoma, Sans-Serif;
+    border-collapse: collapse; 
+    table-layout: fixed;
+    
+    width: 100%;
+}
+
+tr.R_TestTitlePass td
+{
+    background-color: #80ff80;
+    border: 1px solid #80ff80;
+    font-weight: bold;
+    font-size: 16pt;
+}
+
+tr.R_TestTitleFail
+{
+    background-color: Red;
+    font-weight: bold;
+    font-size: 16pt;
+}
+
+tr.R_TestTitleIncomplete td
+{
+    background-color: #d0b0b0;
+    font-weight: bold;
+    font-size: 16pt;
+    border: 1px solid #d0b0b0;
+}
+
+tr.R_TestTitleDeviated td
+{
+    background-color: #8080CC;
+    font-weight: bold;
+    font-size: 16pt;
+    border: 1px solid #d0b0b0;
+}
+
+
+tr.R_TestHeaderFull
+{
+    font-size: 8pt;
+}
+
+tr.R_TestHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_TestInformation
+{
+    background-color: #c0c0c0;
+    border: 1px solid #c0c0c0;
+    font-size: 8pt;
+    font-weight: bold;
+}
+
+
+
+tr.R_CycleTitlePass
+{
+    background-color: #80ff80;
+    border: 1px solid #80ff80;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleFail
+{
+    background-color: Red;
+    border: 1px solid Red;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+
+tr.R_CycleTitleIncomplete
+{
+    background-color: #d0b0b0;
+    border: 1px solid #d0b0b0;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleNotApplicable
+{
+    background-color: #c0c0c0;
+    border: 1px solid #c0c0c0;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleDeviated
+{
+    background-color: #8080cc;
+    border: 1px solid #8080cc;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+
+tr.R_CycleTitlePass td, tr.R_CycleTitleFail td, tr.R_CycleTitleIncomplete td, tr.R_CycleTitleNotApplicable td, tr.RCycleTitleDeviated td
+{
+    border: none;
+}
+
+tr.R_CycleHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_StepTitlePass
+{
+    border: 1px solid #808080;
+    background-color: #e0ffe0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleFail
+{
+    border: 1px solid #808080;
+    background-color: #ffe0e0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleIncomplete
+{
+    border: 1px solid #808080;
+    background-color: #606060;
+    color: #ffffff;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleNotApplicable
+{
+    border: 1px solid #808080;
+    background-color: #f0f0f0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleDeviated
+{
+    border: 1px solid #808080;
+    background-color: #e0e0ff;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+tr.R_StepTitlePass td, tr.R_StepTitleFail td, tr.R_StepTitleIncomplete td, tr.R_StepTitleNotApplicable td, tr.R_StepTitleDeviated td
+{
+    border: none;
+}
+
+
+tr.R_StepHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_StepHeaderFull
+{
+    font-size: 8pt;
+}
+
+tr.R_TestpointHeader
+{
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_Testpoint
+{
+    font-size: 8pt;
+}
+
+td.R_TestpointBlank
+{
+    background-color: #ffffff;
+    border:none;
+ }
+
+td.R_TestpointFailLow, td.R_TestpointFailHigh
+{
+    color: #800000;
+    text-align: center;
+    font-weight: bold;
+}
+
+td.R_TestpointPass
+{
+    color: #008000;
+    text-align: center;
+}
+
+td.R_TestpointIncomplete, td.R_TestpointNotApplicable
+{
+    color: #808080;
+    text-align: center;
+}
+
+td.R_TestpointDeviated
+{
+    font-weight: bold;
+    color: #000080;
+    text-align: center;
+}
+
+tr.R_StripChart
+{
+    font-size: 	8pt;
+}
+
+tr.R_Event
+{
+    font-size: 8pt;
+}
+
+tr.R_Comment
+{
+    font-size: 8pt;
+}
+
+td.R_SummaryTitle
+{
+    font-size: 12pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+td.R_SummaryHeader
+{
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+td.SummaryItem
+{
+    font-size: 8pt;
+}
+
+.R_BlankRow td
+{
+    border: none;
+}
+
+td.center
+{
+    text-align: center;
+}
+
+.PlaceHolder
+{
+    width: 700px;
+    text-align: left;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.PlaceHolderShell
+{
+    margin-left: auto;
+    margin-right: auto;
+    
+    text-align: center;
+    overflow: visible;
+}
+</style>
+<TITLE>test.htm</TITLE>
+</HEAD>
+<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF">
+
+<div class="PlaceHolderShell">
+<div id="pnlPlaceHolder" class="PlaceHolder">
+<TABLE class="R_Main">
+	<colgroup>
+		<!-- This is where you set the width of the table, divided among the 10 columns, total to 700px -->
+		
+		<col style="width: 20px;">
+		<col style="width: 120px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		
+	</colgroup>
+
+	<!-- TM TEST SECTION -->
+
+	<tr class='R_TestTitleIncomplete'>
+		<td colspan='5' align='left'>Test Results</td>
+		<td colspan='5' align='right'>{TM_TEST_RESULT}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Company</td>
+		<td colspan='3'>{TM_TIER1}</td>
+		<td colspan='2'>Location</td>
+		<td colspan='3'>{TM_TIER2}</td>
+	</tr>
+
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Product Group</td>
+		<td colspan='3'>{TM_TIER3}</td>
+		<td colspan='2'>Technology</td>
+		<td colspan='3'>{F_MODELID}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Product Model</td>
+		<td colspan='3'>{TM_TIER5}</td>
+		<td colspan='2'>Serial Number</td>
+		<td colspan='3'>{TM_SERIAL}</td>
+	</tr>
+
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Start Date</td>
+		<td colspan='3'>{TM_STARTTIME}</td>
+		<td colspan='2'>Test System</td>
+		<td colspan='3'>{TM_SYSTEMID}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Stop Date</td>
+		<td colspan='3'>{TM_ENDTIME}</td>
+		<td colspan='2'>Test Duration</td>
+		<td colspan='3'>{TM_DURATION}</td>
+	</tr>
+
+	<!-- TM COMPONENT HEADER SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Component Description</td>
+		<td colspan='7'>Component Value</td>
+	</tr>
+
+	<!-- TM COMPONENT SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+
+	
+	<!-- TM OPTION HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+	
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Option Description</td>
+		<td colspan='7'>Option Value</td>
+	</tr>
+
+	<!-- TM OPTION SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+
+
+	<!-- TM TEST LEVEL DEVIATION SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_CycleTitleIncomplete'>
+		<td colspan='10'>Test Level Deviations</td>
+	</tr>	
+		
+	<tr class='R_Testpoint'>
+		<td colspan='3'>Deviation Reason</td>
+		<td colspan='7'>{TYPE_3950}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='3'>Deviation Action</td>
+		<td colspan='7'>{TYPE_3951}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='3'>Deviation Authorization</td>
+		<td colspan='2'>{TYPE_3952}</td>
+		<td colspan='2'>Deviation Time</td>
+		<td colspan='3'>{TYPE_3953}</td>
+	</tr>
+
+	<!-- TM TEST LEVEL TESTPOINT HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Testpoint Description</td>
+		<td colspan='7'>Testpoint Value</td>
+	</tr>	
+	
+	<!-- TM TEST LEVEL TESTPOINT SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+
+	<!-- TM TEST LEVEL EVENT HEADER SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Event Name</td>
+		<td colspan='7'>Event Value</td>
+	</tr>
+	
+	<!-- TM TEST LEVEL EVENT SECTION -->
+	
+	<tr class='R_Event'>
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+	
+	<!-- TM TEST LEVEL COMMENT SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='10'>Test Comments</td>
+	</tr>
+	
+	<tr class='R_Comment'>
+		<td colspan='10'>{TM_TEST_COMMENT}</td>
+	</tr>
+	
+		
+	<!-- TM TEST LEVEL STRIPCHART SECTION -->
+	<tr class='R_StripChart'>
+		<td colspan='10'><img src="" ></td>
+	</tr>
+	
+	
+	<!-- TM CYCLE SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_CycleTitleIncomplete'>
+		<td colspan='2' align='left'>{TM_CYCLE_CODE}</td>
+		<td colspan='3' align='left'>{TM_CYCLE_NAME}</td>
+		<td colspan='5' align='right'>{TM_CYCLE_RESULT}</td>
+	</tr>
+	
+	<tr class='R_CycleHeaderSplit'>
+		<td colspan='2'>Stop Date:</td>
+		<td colspan='2'>{TM_CYCLE_STOPTIME}</td>
+		<td colspan='2'>Duration:</td>
+		<td colspan='2'>{TM_CYCLE_DURATION}</td>
+		<td colspan='1'>Cycle Runs:</td>
+		<td colspan='1'>{TM_CYCLE_COUNT}</td>
+	</tr>
+	
+	<!-- TM CYCLE LEVEL DEVIATION SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='9'>Cycle Level Deviations</td>
+	</tr>	
+	
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Reason</td>
+		<td colspan='7'>{TYPE_2950}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Action</td>
+		<td colspan='7'>{TYPE_2951}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Authorization</td>
+		<td colspan='2'>{TYPE_2952}</td>
+		<td colspan='2'>Deviation Time</td>
+		<td colspan='3'>{TYPE_2953}</td>
+	</tr>
+	
+	<!-- TM CYCLE LEVEL TESTPOINT HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+	
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Testpoint Description</td>
+		<td colspan='7'>Testpoint Value</td>
+	</tr>	
+
+	<!-- TM CYCLE LEVEL TESTPOINT SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+
+	<!-- TM CYCLE LEVEL EVENT HEADER SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Event Name</td>
+		<td colspan='7'>Event Value</td>
+	</tr>
+	
+	<!-- TM CYCLE LEVEL EVENT SECTION -->
+	
+	<tr class='R_Event'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+	
+	<!-- TM CYCLE LEVEL COMMENT SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='10'>Cycle Comments</td>
+	</tr>
+	
+	<tr class='R_Comment'>
+		<td colspan='10'>{TM_CYCLE_COMMENT}</td>
+	</tr>
+	
+	<!-- TM STEP SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_StepTitleIncomplete'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='1' align='left'>{TM_STEP_CODE}</td>
+		<td colspan='4' align='left'>{TM_STEP_NAME}</td>
+		<td colspan='2' align='left'>{TM_STEP_DURATION}</td>
+		<td colspan='2' align='right'>{TM_STEP_RESULT}</td>
+	</tr>
+	
+	<!-- TM STEP LEVEL DEVIATION SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='9'>Step Level Deviations</td>
+	</tr>	
+	
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Reason</td>
+		<td colspan='7'>{TYPE_1950}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Action</td>
+		<td colspan='7'>{TYPE_1951}</td>
+	</tr>
+
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Deviation Authorization</td>
+		<td colspan='2'>{TYPE_1952}</td>
+		<td colspan='2'>Deviation Time</td>
+		<td colspan='3'>{TYPE_1953}</td>
+	</tr>
+		
+	<!-- TM STEP LEVEL TESTPOINT HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestpointHeader'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='3'>Testpoint</td>
+		<td class='center'>Units</td>
+		<td class='center'>Initial Value</td>
+		<td class='center'>Low Limit</td>
+		<td class='center'>High Limit</td>
+		<td class='center'>Final Value</td>
+		<td class='center'>Status</td>
+	</tr>
+
+	<!-- TM STEP LEVEL TESTPOINT SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td class='center'>{TM_TESTPOINT_UNITS}</td>
+		<td class='center'>{TM_TESTPOINT_INITIAL}</td>
+		<td class='center'>{TM_TESTPOINT_LOW}</td>
+		<td class='center'>{TM_TESTPOINT_HIGH}</td>
+		<td class='center'>{TM_TESTPOINT_VALUE}</td>
+		<td class='R_TestpointIncomplete'>{TM_TESTPOINT_RESULT}</td>
+	</tr>
+
+	<!-- TM STEP LEVEL INFORMATION TESTPOINT SECTION -->
+
+	<tr class='R_Testpoint'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td class='center'>{TM_TESTPOINT_UNITS}</td>
+		<td class='center'>{TM_TESTPOINT_INITIAL}</td>
+		<td class='center'></td>
+		<td class='center'></td>
+		<td class='center'>{TM_TESTPOINT_VALUE}</td>
+		<td class='center'></td>
+	</tr>
+
+	<!-- TM STEP LEVEL EVENT HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+	
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>Event Name</td>
+		<td colspan='7'>Event Value</td>
+	</tr>
+	
+	<!-- TM STEP LEVEL EVENT SECTION -->
+	
+	<tr class='R_Event'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='2'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+	
+	<!-- TM STEP LEVEL COMMENT SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='9'>Step Comments</td>
+	</tr>
+		
+	<tr class='R_Comment'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='9'>{TM_STEP_COMMENT}</td>
+	</tr>	
+		
+	<!-- TM STRIPCHART SECTION -->
+	<tr class='R_StripChart'>
+		<td colspan='1' class='R_TestpointBlank'></td>	
+		<td colspan='9'><img src="" style="width:675px" ></td>
+	</tr>
+	
+
+	<!-- TM END SECTION -->
+
+</div></div>
+</table>
+</BODY>
+</HTML>

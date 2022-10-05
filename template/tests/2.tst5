@@ -1,0 +1,26 @@
+TestDesigner Version 5.0.10.0 - Last Saved: (11/09/2013 at 10:20 AM)
+
+[Properties]
+TestName=
+
+
+
+
+[Step]
+Index=Untitled
+Title=Untitled Step
+UpdateRate=100
+Enabled=YES
+
+
+[Object] ANALOGCONTROL
+Border=0,0,200,100
+Precision=1
+Style=(default)
+Ramping=<|><|><|>
+Type=DIRECTOUTPUT
+
+
+[StepEnd]
+
+

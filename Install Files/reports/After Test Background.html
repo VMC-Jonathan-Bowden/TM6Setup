@@ -1,0 +1,446 @@
+<!DOCTYPE 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<HTML>
+<HEAD>
+<META content="TX_HTML32 10.1.201.500" name=GENERATOR>
+<style>
+body 
+{
+    text-align: center;
+}
+
+.pagebreak 
+{ 
+	page-break-before: always; 
+}
+
+.R_Main td
+{
+    max-width: 70px;
+    min-width: 70px;
+    border: 1px solid #808080;
+    padding: 2px 2px 2px 2px;
+    margin: 0;
+    white-space: normal;
+    min-height: 12px;
+}
+
+table.R_Main
+{
+    font-family: "Segoe UI", Tahoma, Sans-Serif;
+    border-collapse: collapse; 
+    table-layout: fixed;
+    
+    width: 100%;
+}
+
+tr.R_TestTitlePass td
+{
+    background-color: #80ff80;
+    border: 1px solid #80ff80;
+    font-weight: bold;
+    font-size: 16pt;
+}
+
+tr.R_TestTitleFail
+{
+    background-color: Red;
+    font-weight: bold;
+    font-size: 16pt;
+}
+
+tr.R_TestTitleIncomplete td
+{
+    background-color: #d0b0b0;
+    font-weight: bold;
+    font-size: 16pt;
+    border: 1px solid #d0b0b0;
+}
+
+tr.R_TestTitleDeviated td
+{
+    background-color: #8080CC;
+    font-weight: bold;
+    font-size: 16pt;
+    border: 1px solid #d0b0b0;
+}
+
+
+tr.R_TestHeaderFull
+{
+    font-size: 8pt;
+}
+
+tr.R_TestHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_TestInformation
+{
+    background-color: #c0c0c0;
+    border: 1px solid #c0c0c0;
+    font-size: 8pt;
+    font-weight: bold;
+}
+
+
+
+tr.R_CycleTitlePass
+{
+    background-color: #80ff80;
+    border: 1px solid #80ff80;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleFail
+{
+    background-color: Red;
+    border: 1px solid Red;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+
+tr.R_CycleTitleIncomplete
+{
+    background-color: #d0b0b0;
+    border: 1px solid #d0b0b0;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleNotApplicable
+{
+    background-color: #c0c0c0;
+    border: 1px solid #c0c0c0;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+tr.R_CycleTitleDeviated
+{
+    background-color: #8080cc;
+    border: 1px solid #8080cc;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+
+tr.R_CycleTitlePass td, tr.R_CycleTitleFail td, tr.R_CycleTitleIncomplete td, tr.R_CycleTitleNotApplicable td, tr.RCycleTitleDeviated td
+{
+    border: none;
+}
+
+tr.R_CycleHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_StepTitlePass
+{
+    border: 1px solid #808080;
+    background-color: #e0ffe0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleFail
+{
+    border: 1px solid #808080;
+    background-color: #ffe0e0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleIncomplete
+{
+    border: 1px solid #808080;
+    background-color: #606060;
+    color: #ffffff;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleNotApplicable
+{
+    border: 1px solid #808080;
+    background-color: #f0f0f0;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_StepTitleDeviated
+{
+    border: 1px solid #808080;
+    background-color: #e0e0ff;
+    font-size: 10pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+tr.R_StepTitlePass td, tr.R_StepTitleFail td, tr.R_StepTitleIncomplete td, tr.R_StepTitleNotApplicable td, tr.R_StepTitleDeviated td
+{
+    border: none;
+}
+
+
+tr.R_StepHeaderSplit
+{
+    font-size: 8pt;
+}
+
+tr.R_StepHeaderFull
+{
+    font-size: 8pt;
+}
+
+tr.R_TestpointHeader
+{
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+tr.R_Testpoint
+{
+    font-size: 8pt;
+}
+
+td.R_TestpointBlank
+{
+    background-color: #ffffff;
+    border:none;
+ }
+
+td.R_TestpointFailLow, td.R_TestpointFailHigh
+{
+    color: #800000;
+    text-align: center;
+    font-weight: bold;
+}
+
+td.R_TestpointPass
+{
+    color: #008000;
+    text-align: center;
+}
+
+td.R_TestpointIncomplete, td.R_TestpointNotApplicable
+{
+    color: #808080;
+    text-align: center;
+}
+
+td.R_TestpointDeviated
+{
+    font-weight: bold;
+    color: #000080;
+    text-align: center;
+}
+
+tr.R_StripChart
+{
+    font-size: 	8pt;
+}
+
+tr.R_Event
+{
+    font-size: 8pt;
+}
+
+td.R_SummaryTitle
+{
+    font-size: 12pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+td.R_SummaryHeader
+{
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+td.SummaryItem
+{
+    font-size: 8pt;
+}
+
+.R_BlankRow td
+{
+    border: none;
+}
+
+td.center
+{
+    text-align: center;
+}
+
+.button {
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.button1 {
+  background-color: white;
+  color: black;
+  border: 2px solid #4CAF50;
+}
+
+.button1:hover {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.button2 {
+  background-color: white;
+  color: black;
+  border: 2px solid #008CBA;
+}
+
+.button2:hover {
+  background-color: #008CBA;
+  color: white;
+}
+
+.PlaceHolder
+{
+    width: 700px;
+    text-align: left;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.PlaceHolderShell
+{
+    margin-left: auto;
+    margin-right: auto;
+    
+    text-align: center;
+    overflow: visible;
+}
+</style>
+<TITLE>test.htm</TITLE>
+</HEAD>
+<BODY BGCOLOR="#000000" TEXT="#FFFFFF" LINK="#0000FF">
+
+<div class="PlaceHolderShell">
+<div id="pnlPlaceHolder" class="PlaceHolder">
+<TABLE class="R_Main">
+	<colgroup>
+		<!-- This is where you set the width of the table, divided among the 10 columns, total to 700px -->
+		
+		<col style="width: 20px;">
+		<col style="width: 120x;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		<col style="width: 70px;">
+		
+	</colgroup>
+
+	<!-- TM TEST SECTION -->
+
+	<tr class='R_TestTitleIncomplete'>
+		<td colspan='5' align='left'>Test Results</td>
+		<td colspan='5' align='right'>{TM_TEST_RESULT}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Company</td>
+		<td colspan='3'>{TM_TIER1}</td>
+		<td colspan='2'>Location</td>
+		<td colspan='3'>{TM_TIER2}</td>
+	</tr>
+
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Product Group</td>
+		<td colspan='3'>{TM_TIER3}</td>
+		<td colspan='2'>Technology</td>
+		<td colspan='3'>{F_MODELID}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Product Model</td>
+		<td colspan='3'>{TM_TIER5}</td>
+		<td colspan='2'>Serial Number</td>
+		<td colspan='3'>{TM_SERIAL}</td>
+	</tr>
+
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Start Date</td>
+		<td colspan='3'>{TM_STARTTIME}</td>
+		<td colspan='2'>Test Procedure</td>
+		<td colspan='3'>{TM_TEST_NAME}</td>
+	</tr>
+	
+	<tr class='R_TestHeaderSplit'>
+		<td colspan='2'>Stop Date</td>
+		<td colspan='3'>{TM_ENDTIME}</td>
+		<td colspan='2'>Test Duration</td>
+		<td colspan='3'>{TM_TEST_DURATION}</td>
+	</tr>
+
+	<!-- TM COMPONENT HEADER SECTION -->
+	
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Component Description</td>
+		<td colspan='7'>Component Value</td>
+	</tr>
+
+	<!-- TM COMPONENT SECTION -->
+	
+	<tr class='R_Testpoint'>
+		<td colspan='3'>{TM_TESTPOINT_NAME}</td>
+		<td colspan='7'>{TM_TESTPOINT_VALUE}</td>
+	</tr>
+
+
+	
+	<!-- TM OPTION HEADER SECTION -->
+
+	<tr class='R_BlankRow'><td colspan='10'></td></tr>
+	
+	<tr class='R_TestInformation'>
+		<td colspan='3'>Option Description</td>
+		<td colspan='7'>Option Value</td>
+	</tr>
+
+	<tr class='R_TestInformation'>
+		<td colspan='3'><input type="text" id="lname" name="lname"><br><br></td>
+		<td colspan='7'><button class="button button2">Blue</button></td>
+	</tr>
+		
+		
+	
+
+
+	
+</div></div>
+</table>
+</BODY>
+</HTML>

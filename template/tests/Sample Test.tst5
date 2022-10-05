@@ -1,0 +1,879 @@
+TestDesigner Version 5.0.0.131 - Last Saved: (05/08/2013 at 11:37 AM)
+
+[Properties]
+TestName=
+
+
+[Style]  TEXTBOX<|>LARGE TEXT DISPLAY<|>2<|>9<|>Arial<|>36<|>BOLD<|>Arial<|>20<|><|>0xC0C0C0<|>1<|>1<|>30<|>0xFFFFFF<|>0x008000<|>0x000000<|>5<|>5<|>
+[Style]  BUTTON<|>TD_ButtonNav<|>3<|>12<|>Arial<|>9<|><|>Arial<|>9<|><|>Arial Black<|>14<|>BOLD<|>0x6464C8<|>1<|>0<|>30<|>0xFFFFFF<|>0x008000<|>0xFFFFFF<|>0xFFFFFF<|>0xFFFF00<|>0x5050B4<|>100<|>1<|>
+[Style]  TEXTBOX<|>Welcome Box<|>2<|>9<|>Arial<|>24<|>BOLD<|>Arial<|>25<|>BOLD ITALIC<|>0xC0C0C0<|>1<|>1<|>40<|>0xFFFFFF<|>0x000080<|>0x000000<|>5<|>5<|>
+
+
+[Step]
+Index=LOGIN
+Title=Login Step
+UpdateRate=100
+Enabled=YES
+BackStep=TRUE
+
+
+[Object] TEXTBOX
+Border=5,5,990,260
+Display=
+Enabled=
+Title=Welcome to Quality Boat Manufacturing
+Scroll=NO
+Update=NO
+Style=Welcome Box
+Field=
+Field=We make quality virtual boats for your
+Field=introduction to TestManager 5.0 !
+Field=
+Field=
+Field=
+Field=
+Field=
+Field=
+Field=
+Field=
+Field=
+Field=
+
+
+[Object] TEXTBOX
+Border=210,275,610,60
+Display=
+Enabled=
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Please enter test information.
+
+
+[Object] DATAENTRY
+Border=210,345,610,65
+Prompt=Select Market
+Style=(default)
+Type=COMBOBOX
+Variable=MARKET
+ForceCase=NONE
+MaxLength=50
+Items=3<|>Europe<|>North America<|>South America
+
+
+[Object] DATAENTRY
+Border=210,415,610,70
+Prompt=Serial Number:
+Style=(default)
+Type=SIMPLE
+Variable=TM_SERIAL
+Default="HBN000"
+Format=LLL000000
+ForceCase=UPPER
+MaxLength=20
+
+
+[Object] DATAENTRY
+Border=210,490,610,70
+Prompt=Operator:
+Style=(default)
+Type=SIMPLE
+Variable=OPERATOR
+ForceCase=NONE
+MaxLength=20
+
+
+[Object] TEXTBOX
+Border=210,570,610,90
+Display=
+Enabled=
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Press F3 to continue.
+Field=
+
+
+[Object] BUTTON
+Border=210,660,200,50
+Variable=C003_ENABLED
+Style=(default)
+Prompt=Enable Cycle 3
+Type=TEXT
+DesiredState=NONE
+Default=0
+
+
+[Object] BUTTON
+Border=415,660,200,50
+Variable=S002_ENABLED
+Style=(default)
+Prompt=Enable Step 2
+Type=TEXT
+DesiredState=NONE
+Default=0
+
+
+[Object] BUTTON
+Border=620,660,200,50
+Variable=A002_ENABLED
+Style=(default)
+Prompt=Enable Attribute 2
+Type=TEXT
+DesiredState=NONE
+Default=0
+
+
+[Attributes]
+0<|>Sales Market<|>MARKET<|><|><|><|>
+
+[StepEnd]
+
+
+[Step]
+Index=MENU
+Title=Main Menu
+UpdateRate=10
+Enabled=YES
+Variable=TD_FULLTEST_STATUS
+CycleStep=MENU
+
+
+[Object] TEXTBOX
+Border=0,0,1000,100
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Main Menu
+CycleObject=200
+
+
+[Object] TEXTBOX
+Border=0,100,1000,650
+Display=
+Enabled=
+Scroll=NO
+Update=NO
+Style=(default)
+Field=
+
+
+[Object] TABLE
+Border=695,20,295,60
+Style=(default)
+Size=1<|>1
+Row=@PF(TM_TEST_STATUS)
+CycleObject=502
+
+
+[Object] BUTTON
+Border=0,100,250,75
+Variable=TD_RUNALL
+Style=(default)
+Prompt=Run All Cycles
+Type=TEXT
+DesiredState=NONE
+CycleObject=400
+
+
+[Object] BUTTON
+Border=0,175,250,75
+Enabled=
+Variable=TD_GOTO_C001
+Style=(default)
+Prompt=Cycle 1
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=600
+
+
+[Object] TEXTBOX
+Border=125,175,50,75
+Enabled=
+Scroll=NO
+Update=YES
+Style=(default)
+Field=TM_C001_COUNT
+CycleObject=701
+
+
+[Object] TABLE
+Border=251,175,150,75
+Enabled=
+Style=(default)
+Variable=TD_C001_PASSED
+Size=1<|>1
+Row=@PF(TM_C001_STATUS)
+CycleObject=800
+
+
+[Object] BUTTON
+Border=0,250,250,75
+Enabled=
+Variable=TD_GOTO_C002
+Style=(default)
+Prompt=Cycle 2
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=601
+
+
+[Object] TEXTBOX
+Border=125,250,50,75
+Enabled=
+Scroll=NO
+Update=YES
+Style=(default)
+Field=TM_C002_COUNT
+CycleObject=702
+
+
+[Object] TABLE
+Border=251,250,150,75
+Enabled=
+Style=(default)
+Variable=TD_C002_PASSED
+Size=1<|>1
+Row=@PF(TM_C002_STATUS)
+CycleObject=801
+
+
+[Object] BUTTON
+Border=0,325,250,75
+Enabled=C003_ENABLED
+Variable=TD_GOTO_C003
+Style=(default)
+Prompt=Cycle 3
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=602
+
+
+[Object] TEXTBOX
+Border=125,325,50,75
+Enabled=C003_ENABLED
+Scroll=NO
+Update=YES
+Style=(default)
+Field=TM_C003_COUNT
+CycleObject=703
+
+
+[Object] TABLE
+Border=251,325,150,75
+Enabled=C003_ENABLED
+Style=(default)
+Variable=TD_C003_PASSED
+Size=1<|>1
+Row=@PF(TM_C003_STATUS)
+CycleObject=802
+
+
+[Object] JUMP
+Field=DURING<|>NEXTCYCLE<|><|>TRUE<|>TD_RUNALL<|><|>NO
+Field=DURING<|>CYCLE<|>C001<|>TRUE<|>TD_GOTO_C001 <|><|>NO
+Field=DURING<|>CYCLE<|>C002<|>TRUE<|>TD_GOTO_C002 <|><|>NO
+Field=DURING<|>CYCLE<|>C003<|>TRUE<|>TD_GOTO_C003  && C003_ENABLED<|><|>NO
+CycleObject=300
+
+
+[StepEnd]
+
+
+
+[Cycle]
+Name=Cycle 1
+Code=C001
+
+[Step]
+Index=START
+Title=Initialize Cycle
+UpdateRate=100
+Enabled=YES
+CycleStep=START
+
+
+[Object] FLAG
+Comment=Initialize Cycle and Attribute Results
+Field=C001_S001_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C001_S001_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=V_C001_S001_MAXVALUE<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C001_S002_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C001_S002_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+CycleObject=102
+
+
+[Object] JUMP
+Field=DURING<|>NEXT<|><|>TRUE<|>1<|>100<|>NO
+CycleObject=302
+
+
+[StepEnd]
+
+
+[Step]
+Index=GLOBAL
+Title=Cycle Global Objects
+UpdateRate=100
+Enabled=YES
+Update=CYCLE
+CycleStep=GLOBAL
+
+
+[StepEnd]
+
+
+[Step]
+Index=S001
+Title=Step 1
+UpdateRate=10
+Enabled=YES
+InitialTrigger=RISING<|>v_btn1<|>
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C001_S001_A001
+Attribute=0
+Style=(default)
+Prompt=C001_S001_A001
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Variable=C001_S001_A002
+Attribute=0
+Style=(default)
+Prompt=C001_S001_A002
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] NUMERICDISPLAY
+Border=0,0,250,180
+Title=Max Value
+Style=(default)
+Equation=@SIN(TM_STEP_DURATION)
+Variable=V_C001_S001_MAXVALUE
+Attribute=0
+FilterValue=1
+Type=STANDARD
+Style=(default)
+Precision=2
+Alarm=0<|>-0.5<|>0.5
+
+
+[Object] BUTTON
+Border=395,475,215,90
+Title=Capture Initials
+Variable=v_btn1
+Style=(default)
+Type=TEXT
+DesiredState=NONE
+Default=0
+
+
+[StepEnd]
+
+
+[Step]
+Index=S002
+Title=Step 2
+UpdateRate=10
+Enabled=YES
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C001_S002_A001
+Attribute=0
+Style=(default)
+Prompt=C001_S002_A001
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Enabled=A002_ENABLED
+Variable=C001_S002_A002
+Attribute=0
+Style=(default)
+Prompt=C001_S002_A002
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[StepEnd]
+
+
+[Step]
+Index=END
+Title=Summary
+UpdateRate=100
+Enabled=YES
+CycleStep=END
+
+
+[Object] TEXTBOX
+Border=0,0,250,60
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Summary Results
+CycleObject=201
+
+
+[Object] BUTTON
+Border=250,0,250,60
+Variable=TD_MENU
+Style=(default)
+Prompt=Main Menu
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=604
+
+
+[Object] BUTTON
+Border=500,0,250,60
+Variable=TD_RERUN
+Style=(default)
+Prompt=Repeat Cycle
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=605
+
+
+[Object] BUTTON
+Border=750,0,250,60
+Variable=TD_CONTINUE
+Style=(default)
+Prompt=Continue
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=606
+
+
+[Object] REPORT
+Border=0,60,1000,690
+CycleObject=1000
+Cycle=C001
+
+
+[Object] JUMP
+Field=DURING<|>GOTO<|>MENU<|>TRUE<|>TD_MENU<|><|>NO
+Field=DURING<|>GOTO<|>C001_START<|>TRUE<|>TD_RERUN<|><|>NO
+Field=DURING<|>NEXTCYCLE<|><|>TRUE<|>TD_CONTINUE<|><|>NO
+Field=AFTER<|>NEXTCYCLE<|><|>TRUE<|>TD_RUNALL<|><|>NO
+Field=AFTER<|>GOTO<|>MENU<|>NONE<|><|><|>NO
+CycleObject=301
+
+
+[StepEnd]
+
+
+
+[CycleEnd]
+
+
+[Cycle]
+Name=Cycle 2
+Code=C002
+
+[Step]
+Index=START
+Title=Initialize Cycle
+UpdateRate=100
+Enabled=YES
+CycleStep=START
+
+
+[Object] FLAG
+Comment=Initialize Cycle and Attribute Results
+Field=C002_S001_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C002_S001_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C002_S002_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C002_S002_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+CycleObject=102
+
+
+[Object] JUMP
+Field=DURING<|>NEXT<|><|>TRUE<|>1<|>100<|>NO
+CycleObject=302
+
+
+[StepEnd]
+
+
+[Step]
+Index=GLOBAL
+Title=Cycle Global Objects
+UpdateRate=100
+Enabled=YES
+Update=CYCLE
+CycleStep=GLOBAL
+
+
+[StepEnd]
+
+
+[Step]
+Index=S001
+Title=Step 1
+UpdateRate=10
+Enabled=YES
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C002_S001_A001
+Attribute=0
+Style=(default)
+Prompt=C002_S001_A001
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Variable=C002_S001_A002
+Attribute=0
+Style=(default)
+Prompt=C002_S001_A002
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[StepEnd]
+
+
+[Step]
+Index=S002
+Title=Step 2
+UpdateRate=10
+Enabled=S002_ENABLED
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C002_S002_A001
+Attribute=0
+Style=(default)
+Prompt=This should be the text for report
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Variable=C002_S002_A002
+Attribute=0
+Style=(default)
+Prompt=This is testpoint name
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] NUMERICDISPLAY
+Border=0,85,250,85
+Title=I
+Style=(default)
+Equation=V_ITERM_OUT
+FilterValue=1
+Type=STANDARD
+Style=(default)
+Precision=4
+
+
+[StepEnd]
+
+
+[Step]
+Index=END
+Title=Summary
+UpdateRate=100
+Enabled=YES
+CycleStep=END
+
+
+[Object] JUMP
+Field=DURING<|>GOTO<|>MENU<|>TRUE<|>TD_MENU<|><|>NO
+Field=DURING<|>GOTO<|>C002_START<|>TRUE<|>TD_RERUN<|><|>NO
+Field=DURING<|>NEXTCYCLE<|><|>TRUE<|>TD_CONTINUE<|><|>NO
+Field=AFTER<|>NEXTCYCLE<|><|>TRUE<|>TD_RUNALL<|><|>NO
+Field=AFTER<|>GOTO<|>MENU<|>NONE<|><|><|>NO
+CycleObject=301
+
+
+[Object] TEXTBOX
+Border=0,0,250,60
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Summary Results
+CycleObject=201
+
+
+[Object] BUTTON
+Border=250,0,250,60
+Variable=TD_MENU
+Style=(default)
+Prompt=Main Menu
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=604
+
+
+[Object] BUTTON
+Border=500,0,250,60
+Variable=TD_RERUN
+Style=(default)
+Prompt=Repeat Cycle
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=605
+
+
+[Object] BUTTON
+Border=750,0,250,60
+Variable=TD_CONTINUE
+Style=(default)
+Prompt=Continue
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=606
+
+
+[Object] REPORT
+Border=0,60,1000,690
+CycleObject=1000
+Cycle=C002
+
+
+[StepEnd]
+
+
+
+[CycleEnd]
+
+
+[Cycle]
+Name=Cycle 3
+Code=C003
+Enabled=C003_ENABLED
+
+[Step]
+Index=START
+Title=Initialize Cycle
+UpdateRate=100
+Enabled=YES
+CycleStep=START
+
+
+[Object] FLAG
+Comment=Initialize Cycle and Attribute Results
+Field=C003_S001_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C003_S001_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C003_S002_A001<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+Field=C003_S002_A002<|>NUMBER<|>FAIL<|>NONE<|><|><|>0<|>0<|><|>NO
+CycleObject=102
+
+
+[Object] JUMP
+Field=DURING<|>NEXT<|><|>TRUE<|>1<|>100<|>NO
+CycleObject=302
+
+
+[StepEnd]
+
+
+[Step]
+Index=GLOBAL
+Title=Cycle Global Objects
+UpdateRate=100
+Enabled=YES
+Update=CYCLE
+CycleStep=GLOBAL
+
+
+[StepEnd]
+
+
+[Step]
+Index=S001
+Title=Step 1
+UpdateRate=10
+Enabled=YES
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C003_S001_A001
+Attribute=0
+Style=(default)
+Prompt=C003_S001_A001
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Variable=C003_S001_A002
+Attribute=0
+Style=(default)
+Prompt=C003_S001_A002
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[StepEnd]
+
+
+[Step]
+Index=S002
+Title=Step 2
+UpdateRate=10
+Enabled=YES
+
+
+[Object] BUTTON
+Border=395,195,500,130
+Variable=C003_S002_A001
+Attribute=0
+Style=(default)
+Prompt=C003_S002_A001
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[Object] BUTTON
+Border=395,325,500,130
+Variable=C003_S002_A002
+Attribute=0
+Style=(default)
+Prompt=C003_S002_A002
+Type=TEXT
+DesiredState=ON
+Default=0
+OffString=NO
+OnString=OK
+
+
+[StepEnd]
+
+
+[Step]
+Index=END
+Title=Summary
+UpdateRate=100
+Enabled=YES
+CycleStep=END
+
+
+[Object] TEXTBOX
+Border=0,0,250,60
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Summary Results
+CycleObject=201
+
+
+[Object] BUTTON
+Border=250,0,250,60
+Variable=TD_MENU
+Style=(default)
+Prompt=Main Menu
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=604
+
+
+[Object] BUTTON
+Border=500,0,250,60
+Variable=TD_RERUN
+Style=(default)
+Prompt=Repeat Cycle
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=605
+
+
+[Object] BUTTON
+Border=750,0,250,60
+Variable=TD_CONTINUE
+Style=(default)
+Prompt=Continue
+Type=TEXT
+DesiredState=NONE
+Default=0
+CycleObject=606
+
+
+[Object] REPORT
+Border=0,60,1000,690
+CycleObject=1000
+Cycle=C003
+
+
+[Object] JUMP
+Field=DURING<|>GOTO<|>MENU<|>TRUE<|>TD_MENU<|><|>NO
+Field=DURING<|>GOTO<|>C003_START<|>TRUE<|>TD_RERUN<|><|>NO
+Field=DURING<|>NEXTCYCLE<|><|>TRUE<|>TD_CONTINUE<|><|>NO
+Field=AFTER<|>NEXTCYCLE<|><|>TRUE<|>TD_RUNALL<|><|>NO
+Field=AFTER<|>GOTO<|>MENU<|>NONE<|><|><|>NO
+CycleObject=301
+
+
+[StepEnd]
+
+
+
+[CycleEnd]
+

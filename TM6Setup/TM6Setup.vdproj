@@ -111,6 +111,12 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_6195970422C64D519C1D8058A72B1BB3"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_6313C7928B114E44B13401C5E9B892CA"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -153,12 +159,6 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_89D156A3114C4CF0B84459090E45279A"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_91AFEF33D7EE4EF7B44F489633F36CA2"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -177,13 +177,31 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_9DD5BF416E424CC48F2B1B66119B1C8F"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_A9414D1F70E642BD9DC137F5ECE93D75"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
+        "MsmKey" = "8:_B3FC28080D304B1296F6181574753105"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_B93ACC556B9D4993B8774D8716EA04D1"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C4764726000343659D5C3F9732E88091"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -231,12 +249,6 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_F69FE71E6FA846FA8992F7A9049C3131"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_F9077C8351274D249D6102953EDC8123"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -245,6 +257,12 @@
         {
         "MsmKey" = "8:_F9B442A7F6794B719A593229A1C21AFE"
         "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_UNDEFINED"
+        "OwnerKey" = "8:_B3FC28080D304B1296F6181574753105"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -298,6 +316,14 @@
         {
             "LaunchCondition"
             {
+                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_99D97927100F4C61B2BAA5233255D0C8"
+                {
+                "Name" = "8:.NET Framework"
+                "Message" = "8:[VSDNETMSG]"
+                "FrameworkVersion" = "8:.NETFramework,Version=v4.0,Profile=Client"
+                "AllowLaterVersions" = "11:FALSE"
+                "InstallUrl" = "8:http://go.microsoft.com/fwlink/?LinkId=131000"
+                }
             }
         }
         "File"
@@ -622,6 +648,26 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_6195970422C64D519C1D8058A72B1BB3"
+            {
+            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\template\\VMC_Monitor.ico"
+            "TargetName" = "8:VMC_Monitor.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_DB98F894078E4FCFA806E6BA5F4DAEC1"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_6313C7928B114E44B13401C5E9B892CA"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\tools\\VMC_Monitor.exe"
@@ -762,26 +808,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_89D156A3114C4CF0B84459090E45279A"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\template\\params\\Sample.prm"
-            "TargetName" = "8:Sample.prm"
-            "Tag" = "8:"
-            "Folder" = "8:_0175D8E50F894D82BCE208344C9FF87B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_91AFEF33D7EE4EF7B44F489633F36CA2"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\VMC-SupportFiles\\template\\txtext\\tx_wmf32.flt"
@@ -842,10 +868,61 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_9DD5BF416E424CC48F2B1B66119B1C8F"
+            {
+            "SourcePath" = "8:..\\template\\Tools\\VMC_Monitor.ico"
+            "TargetName" = "8:VMC_Monitor.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A9414D1F70E642BD9DC137F5ECE93D75"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\TM5ChartViewer.exe"
             "TargetName" = "8:TM5ChartViewer.exe"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_B3FC28080D304B1296F6181574753105"
+            {
+            "AssemblyRegister" = "3:1"
+            "AssemblyIsInGAC" = "11:FALSE"
+            "AssemblyAsmDisplayName" = "8:DatabaseDump, Version=1.0.6.0, Culture=neutral, processorArchitecture=x86"
+                "ScatterAssemblies"
+                {
+                    "_B3FC28080D304B1296F6181574753105"
+                    {
+                    "Name" = "8:DatabaseDump.exe"
+                    "Attributes" = "3:512"
+                    }
+                }
+            "SourcePath" = "8:..\\template\\Tools\\DatabaseDump.exe"
+            "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
@@ -868,6 +945,26 @@
             "TargetName" = "8:Tx32.dll"
             "Tag" = "8:"
             "Folder" = "8:_8BF270D9082D45AA9842252F6E93DE22"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_C4764726000343659D5C3F9732E88091"
+            {
+            "SourcePath" = "8:..\\template\\Tools\\Database Transfer.exe"
+            "TargetName" = "8:Database Transfer.exe"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -1008,26 +1105,6 @@
             "TargetName" = "8:tx_png32.flt"
             "Tag" = "8:"
             "Folder" = "8:_8BF270D9082D45AA9842252F6E93DE22"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_F69FE71E6FA846FA8992F7A9049C3131"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\template\\params\\original1.Sample.prm"
-            "TargetName" = "8:original1.Sample.prm"
-            "Tag" = "8:"
-            "Folder" = "8:_0175D8E50F894D82BCE208344C9FF87B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -1243,6 +1320,17 @@
                     }
                 }
             }
+            "{1525181F-901A-416C-8A58-119130FE478E}:_DB98F894078E4FCFA806E6BA5F4DAEC1"
+            {
+            "Name" = "8:#1924"
+            "AlwaysCreate" = "11:FALSE"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Property" = "8:WindowsFolder"
+                "Folders"
+                {
+                }
+            }
         }
         "LaunchCondition"
         {
@@ -1259,21 +1347,21 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:VMC-TestManager"
-        "ProductCode" = "8:{C7763441-4FD1-4FBE-9DEC-044E63B95422}"
-        "PackageCode" = "8:{2A865D1E-C121-4DBD-87C0-D3FFFBBA2125}"
-        "UpgradeCode" = "8:{01D71C09-6BA3-41ED-91D2-CA84D9166642}"
+        "ProductCode" = "8:{F87B0E03-5C61-4AD0-8ED4-75C3F7410A0E}"
+        "PackageCode" = "8:{3D9348C2-9BA9-43F4-BB14-22FCFE714A58}"
+        "UpgradeCode" = "8:{113E6FD7-CCD5-42A5-92D9-072D781A59FD}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.0.0"
+        "ProductVersion" = "8:6.0.1"
         "Manufacturer" = "8:VMC Information Services"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
         "Title" = "8:VMC-TestManager"
         "Subject" = "8:"
-        "ARPCONTACT" = "8:craftibob@gmail.com"
+        "ARPCONTACT" = "8:VMC Information Services"
         "Keywords" = "8:"
         "ARPCOMMENTS" = "8:"
         "ARPURLINFOABOUT" = "8:"

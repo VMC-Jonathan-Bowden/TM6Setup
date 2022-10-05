@@ -1,0 +1,283 @@
+TestDesigner Version 5.0.83.0 - Last Saved: (2021-01-20 at 10:29 AM)
+
+[Properties]
+TestName=
+
+
+[Style]  NUMERICDISPLAY<|>SIDEBAR<|>5<|>21<|>Arial<|>14<|><|>Arial<|>18<|><|>Arial<|>12<|><|>Arial<|>10<|>BOLD<|>Arial<|>10<|><|>0xC0C0C0<|>1<|>1<|>30<|>0xFFFFFF<|>0x008000<|>0x00<|>2<|>0x00C000<|>0x800000<|>0xFF0000<|>0xFF0000<|>0x00<|>0x00<|>2<|>2<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+[Style]  NUMERICDISPLAY<|>BARONLY<|>5<|>21<|>Arial<|>14<|><|>Arial<|>18<|><|>Arial<|>12<|><|>Arial<|>10<|>BOLD<|>Arial<|>10<|><|>0xC0C0C0<|>1<|>1<|>30<|>0xFFFFFF<|>0x008000<|>0x00<|>2<|>0x00C000<|>0x800000<|>0xFF0000<|>1<|>0x00<|>0x00<|>0<|>0<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+[Style]  NUMERICDISPLAY<|>COLORS<|>5<|>21<|>Arial<|>14<|><|>Arial<|>18<|><|>Arial<|>12<|><|>Arial<|>10<|>BOLD<|>Arial<|>10<|><|>0xC0C0C0<|>1<|>1<|>30<|>0xFFFFFF<|>0x008000<|>0x328080<|>2<|>0x787828<|>0x800000<|>0xFF0000<|>1<|>0x00<|>0xFFFFFF<|>1<|>2<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+[Style]  NUMERICDISPLAY<|>BIGFONTS<|>5<|>21<|>Arial<|>18<|><|>Arial<|>30<|><|>Arial<|>17<|><|>Arial<|>16<|>BOLD<|>Arial<|>16<|><|>0xC0C0C0<|>1<|>1<|>41<|>0xFFFFFF<|>0x008000<|>0x00<|>2<|>0x00C000<|>0x800000<|>0xFF0000<|>0xFF0000<|>0x00<|>0x00<|>1<|>2<|>40<|>1<|>0xC0C0C0<|>2<|>0xF00000<|>
+
+
+[Step]
+Index=
+Title=Numeric Display Objects
+UpdateRate=40
+Enabled=YES
+
+
+[Object] FLAG
+Field=MAX_ALARMþNUMBERþPASSþNONEþþþ175þ0þ<|>NUMBER<|>PASS<|>NONE<|><|><|><|>0<|><|>NO
+Field=MAX_ALARMþNUMBERþPASSþEQUATIONþ1þþMAX_ALARM 0.01 -þ0þ<|>NUMBER<|>PASS<|>NONE<|><|><|><|>0<|><|>NO
+
+
+
+[Object] TEXTBOX
+Border=10,5,980,35
+Scroll=NO
+Update=NO
+Style=(default)
+Field=All Numeric Display Objects with default style
+
+
+
+[Object] NUMERICDISPLAY
+Border=10,50,180,300
+Title=Vertical Bar
+TestpointIndex=
+Style=(default)
+Equation=SLIDER_1
+Variable=FILTER
+FilterValue=1000
+Type=VBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=210,50,180,300
+Title=Horizontal Bar
+TestpointIndex=
+Style=(default)
+Equation=FILTER
+FilterValue=5000
+Type=HBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=410,50,180,300
+Title=TM4.6 Display
+Enabled=
+Style=(default)
+Equation=FILTER
+FilterValue=3800
+Type=STANDARD
+Precision=1
+Units=V
+
+
+
+[Object] NUMERICDISPLAY
+Border=610,50,180,40
+Title=Compact Display
+Enabled=
+Style=(default)
+Equation=FILTER
+FilterValue=7000
+Type=COMPACT
+Precision=1
+Units=V
+
+
+
+[Object] NUMERICDISPLAY
+Border=810,50,180,300
+Title=Gauge Display
+TestpointIndex=
+Style=(default)
+Equation=FILTER
+FilterValue=7500
+Type=GAUGE
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=10,400,180,300
+Title=Meter Display
+TestpointIndex=
+Style=(default)
+Equation=FILTER
+FilterValue=2200
+Type=METER
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[StepEnd]
+
+
+[Step]
+Index=
+Title=Various Numeric Display Examples
+UpdateRate=40
+Enabled=YES
+
+
+[Object] FLAG
+
+
+
+[Object] TEXTBOX
+Border=10,5,980,35
+Scroll=NO
+Update=NO
+Style=(default)
+Field=Various Numeric Display Examples
+
+
+
+[Object] NUMERICDISPLAY
+Border=10,50,180,300
+Title=Style: SIDEBAR
+TestpointIndex=
+Style=SIDEBAR
+Equation=SLIDER_1
+FilterValue=6000
+Type=VBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=210,50,180,300
+Title=Bar Only Style
+TestpointIndex=
+Style=BARONLY
+Equation=SLIDER_1
+FilterValue=5000
+Type=VBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=410,50,180,300
+Title=Another SIDEBAR style
+TestpointIndex=
+Style=SIDEBAR
+Equation=SLIDER_1
+FilterValue=4000
+Type=HBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=610,50,180,300
+Title=Horizontal Bar Only
+TestpointIndex=
+Style=BARONLY
+Equation=SLIDER_1
+FilterValue=7000
+Type=HBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=810,50,180,300
+Title=Colorful Style
+TestpointIndex=
+Style=COLORS
+Equation=SLIDER_1
+FilterValue=800
+Type=VBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=10,400,180,300
+Title=Big Font Style
+TestpointIndex=
+Style=BIGFONTS
+Equation=SLIDER_1
+Variable=FILTER
+FilterValue=2000
+Type=VBAR
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=210,400,180,300
+Title=Big Fonts Again
+Enabled=
+Style=BIGFONTS
+Equation=SLIDER_1
+FilterValue=1000
+Type=STANDARD
+Precision=1
+Units=V
+
+
+
+[Object] NUMERICDISPLAY
+Border=408,399,180,150
+Title=SIDEBAR
+TestpointIndex=
+Style=SIDEBAR
+Equation=SLIDER_1
+FilterValue=5500
+Type=METER
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=610,400,180,300
+Title=Gauge Object
+TestpointIndex=
+Style=COLORS
+Equation=SLIDER_1
+FilterValue=12000
+Type=GAUGE
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[Object] NUMERICDISPLAY
+Border=810,400,180,300
+Title=Another Meter
+TestpointIndex=
+Style=BARONLY
+Equation=SLIDER_1
+FilterValue=10000
+Type=METER
+Precision=1
+Units=V
+Range=0<|>50
+
+
+
+[StepEnd]
+
+
