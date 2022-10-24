@@ -21,7 +21,37 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_1A3B247D53B74A72B29C7EBD0AE9F84A"
+        "MsmKey" = "8:_03FC7BE5C30D4C0B9027DCCAABD84C7A"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_0662787F1EAA4D6B91CF0B38CE30CE80"
+        "OwnerKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_0662787F1EAA4D6B91CF0B38CE30CE80"
+        "OwnerKey" = "8:_EDADF2CE735A492F948006BD510C3C00"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_0662787F1EAA4D6B91CF0B38CE30CE80"
+        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_1047D5483475476FA6B1327E75456431"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_1567DD2203CD44BB9B19CA68A14CB5E4"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -63,26 +93,86 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_395562E8B1524B2A92BFC6CE7249D0F3"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_39EEAC61EACB4F8D945B565E55DD03F2"
+        "MsmKey" = "8:_3B6A0DAF68D644DA83D5AECD9A2071A6"
+        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_3FB66F05E46E4C9D91497A309544CC21"
-        "OwnerKey" = "8:_UNDEFINED"
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
+        "OwnerKey" = "8:_C2BBC4783A7B499D9A937A19CA6087A5"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
+        "OwnerKey" = "8:_976968A1154E4C2086ADE8235E93220C"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
+        "OwnerKey" = "8:_7E3A8F3600AA4E9EAE688924710561A7"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
+        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_40190D2F25CA461384786481DBA86175"
+        "OwnerKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
         "MsmKey" = "8:_42A0C4CCC10F47F689C9E2C3CDBCB673"
         "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_45A72BFA62674E39A2C16C87CDFFA4F2"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_4B1EE0EDD120491EACDB0A137835BCA5"
+        "OwnerKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_4B1EE0EDD120491EACDB0A137835BCA5"
+        "OwnerKey" = "8:_3B6A0DAF68D644DA83D5AECD9A2071A6"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_4B1EE0EDD120491EACDB0A137835BCA5"
+        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -111,12 +201,6 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_6195970422C64D519C1D8058A72B1BB3"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_6313C7928B114E44B13401C5E9B892CA"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -124,6 +208,12 @@
         "Entry"
         {
         "MsmKey" = "8:_65D0BC73BDEA481A8F90BC54099A8EE3"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_6698EB4EC586492E882C788D940E1E00"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -141,8 +231,50 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
+        "OwnerKey" = "8:_DDB62B1939F24735ABC2538670922433"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_7336108D0099485B964173E6D9314A0A"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_75D683E92DA34C6FB0288786810C41C1"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_77A805BFB7594052A4B29C7F87BC5EA9"
         "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_7B2C93035C97459A8A25C2DF0FE64357"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_7E3A8F3600AA4E9EAE688924710561A7"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_7E3A8F3600AA4E9EAE688924710561A7"
+        "OwnerKey" = "8:_C2BBC4783A7B499D9A937A19CA6087A5"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -165,25 +297,19 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_976968A1154E4C2086ADE8235E93220C"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_97A7DDB84C6D4818A010B4EFC07BAC95"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_9DA7406A4AF949E79996ABE0F3069F29"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_9DD5BF416E424CC48F2B1B66119B1C8F"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A9414D1F70E642BD9DC137F5ECE93D75"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -201,7 +327,37 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_BD9773F8475241379F8AD6D7A3CF716A"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C2BBC4783A7B499D9A937A19CA6087A5"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C2BBC4783A7B499D9A937A19CA6087A5"
+        "OwnerKey" = "8:_DDB62B1939F24735ABC2538670922433"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_C4764726000343659D5C3F9732E88091"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C7CDE8873FA24B9FA912A43A55313442"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_D1FD8332919948DD83E181928910458F"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -219,6 +375,12 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_DDB62B1939F24735ABC2538670922433"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_DE824365E80E465C8DA1E2ACF58D8722"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -231,8 +393,20 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_ED04E83D4C7F4BBBB1DEB60CFCD9A5C3"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_ED67F2BCE48B41F592080D58A89B8714"
         "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_EDADF2CE735A492F948006BD510C3C00"
+        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -244,18 +418,6 @@
         "Entry"
         {
         "MsmKey" = "8:_F356BB0B554742708486EA123DE25E95"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F9077C8351274D249D6102953EDC8123"
-        "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F9B442A7F6794B719A593229A1C21AFE"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -283,6 +445,27 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.0,Profile=Client"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4 Client Profile (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.0,Profile=Client"
+                    }
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:Microsoft.Windows.Installer.3.1"
+                    {
+                    "Name" = "8:Windows Installer 3.1"
+                    "ProductCode" = "8:Microsoft.Windows.Installer.3.1"
+                    }
+                }
+            }
         }
         "Release"
         {
@@ -299,6 +482,27 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.0,Profile=Client"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4 Client Profile (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.0,Profile=Client"
+                    }
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:Microsoft.Windows.Installer.3.1"
+                    {
+                    "Name" = "8:Windows Installer 3.1"
+                    "ProductCode" = "8:Microsoft.Windows.Installer.3.1"
+                    }
+                }
+            }
         }
     }
     "Deployable"
@@ -348,10 +552,50 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1A3B247D53B74A72B29C7EBD0AE9F84A"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_03FC7BE5C30D4C0B9027DCCAABD84C7A"
             {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\TestManager.exe"
-            "TargetName" = "8:TestManager.exe"
+            "SourcePath" = "8:..\\template\\tm6.ico"
+            "TargetName" = "8:tm6.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1047D5483475476FA6B1327E75456431"
+            {
+            "SourcePath" = "8:..\\Install Files\\opencv_core249.dll"
+            "TargetName" = "8:opencv_core249.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1567DD2203CD44BB9B19CA68A14CB5E4"
+            {
+            "SourcePath" = "8:..\\Install Files\\tm5utils.dll"
+            "TargetName" = "8:tm5utils.dll"
             "Tag" = "8:"
             "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
@@ -508,46 +752,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_39EEAC61EACB4F8D945B565E55DD03F2"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\vcredist_x86.exe"
-            "TargetName" = "8:vcredist_x86.exe"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_3FB66F05E46E4C9D91497A309544CC21"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\tm5utils.dll"
-            "TargetName" = "8:tm5utils.dll"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_42A0C4CCC10F47F689C9E2C3CDBCB673"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\VMC-SupportFiles\\template\\txtext\\tx_pdf.dll"
@@ -648,26 +852,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_6195970422C64D519C1D8058A72B1BB3"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\template\\VMC_Monitor.ico"
-            "TargetName" = "8:VMC_Monitor.ico"
-            "Tag" = "8:"
-            "Folder" = "8:_DB98F894078E4FCFA806E6BA5F4DAEC1"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_6313C7928B114E44B13401C5E9B892CA"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\tools\\VMC_Monitor.exe"
@@ -694,6 +878,26 @@
             "TargetName" = "8:Tests.cfg"
             "Tag" = "8:"
             "Folder" = "8:_67960564DFCD4D0E83CA907140FF69BA"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_6698EB4EC586492E882C788D940E1E00"
+            {
+            "SourcePath" = "8:..\\Install Files\\TestManager.sdf"
+            "TargetName" = "8:TestManager.sdf"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -748,12 +952,52 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_75D683E92DA34C6FB0288786810C41C1"
+            {
+            "SourcePath" = "8:..\\Install Files\\opencv_highgui249.dll"
+            "TargetName" = "8:opencv_highgui249.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_8BF270D9082D45AA9842252F6E93DE22"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_77A805BFB7594052A4B29C7F87BC5EA9"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\VMC-SupportFiles\\template\\txtext\\tx_word.dll"
             "TargetName" = "8:tx_word.dll"
             "Tag" = "8:"
             "Folder" = "8:_8BF270D9082D45AA9842252F6E93DE22"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7B2C93035C97459A8A25C2DF0FE64357"
+            {
+            "SourcePath" = "8:..\\Install Files\\opencv_highgui249.dll"
+            "TargetName" = "8:opencv_highgui249.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -848,50 +1092,10 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_9DA7406A4AF949E79996ABE0F3069F29"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\opencv_highgui249.dll"
-            "TargetName" = "8:opencv_highgui249.dll"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_9DD5BF416E424CC48F2B1B66119B1C8F"
             {
             "SourcePath" = "8:..\\template\\Tools\\VMC_Monitor.ico"
             "TargetName" = "8:VMC_Monitor.ico"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A9414D1F70E642BD9DC137F5ECE93D75"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\TM5ChartViewer.exe"
-            "TargetName" = "8:TM5ChartViewer.exe"
             "Tag" = "8:"
             "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Condition" = "8:"
@@ -959,12 +1163,72 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_BD9773F8475241379F8AD6D7A3CF716A"
+            {
+            "SourcePath" = "8:..\\Install Files\\vcredist_x86.exe"
+            "TargetName" = "8:vcredist_x86.exe"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_C4764726000343659D5C3F9732E88091"
             {
             "SourcePath" = "8:..\\template\\Tools\\Database Transfer.exe"
             "TargetName" = "8:Database Transfer.exe"
             "Tag" = "8:"
             "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_C7CDE8873FA24B9FA912A43A55313442"
+            {
+            "SourcePath" = "8:..\\Install Files\\TestManager.exe"
+            "TargetName" = "8:TestManager.exe"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_D1FD8332919948DD83E181928910458F"
+            {
+            "SourcePath" = "8:..\\Install Files\\opencv_core249.dll"
+            "TargetName" = "8:opencv_core249.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_8BF270D9082D45AA9842252F6E93DE22"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -1059,6 +1323,26 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_ED04E83D4C7F4BBBB1DEB60CFCD9A5C3"
+            {
+            "SourcePath" = "8:..\\Install Files\\TM5ChartViewer.exe"
+            "TargetName" = "8:TM5ChartViewer.exe"
+            "Tag" = "8:"
+            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_ED67F2BCE48B41F592080D58A89B8714"
             {
             "SourcePath" = "8:..\\..\\..\\GregInstallers\\VMC-SupportFiles\\template\\txtext\\ic32.ini"
@@ -1119,46 +1403,6 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_F9077C8351274D249D6102953EDC8123"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\TestManager.sdf"
-            "TargetName" = "8:TestManager.sdf"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_F9B442A7F6794B719A593229A1C21AFE"
-            {
-            "SourcePath" = "8:..\\..\\..\\GregInstallers\\TM6 Install Package\\Install Files\\opencv_core249.dll"
-            "TargetName" = "8:opencv_core249.dll"
-            "Tag" = "8:"
-            "Folder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            }
         }
         "FileType"
         {
@@ -1189,7 +1433,7 @@
             }
             "{3C67513D-01DD-4637-8A68-80971EB9504F}:_8C18D85E057A4FE18F16A11CB227526B"
             {
-            "DefaultLocation" = "8:[ProgramFilesFolder][Manufacturer]\\[ProductName]"
+            "DefaultLocation" = "8:c:\\TestManager"
             "Name" = "8:#1925"
             "AlwaysCreate" = "11:FALSE"
             "Condition" = "8:"
@@ -1348,7 +1592,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:VMC-TestManager"
         "ProductCode" = "8:{F87B0E03-5C61-4AD0-8ED4-75C3F7410A0E}"
-        "PackageCode" = "8:{3D9348C2-9BA9-43F4-BB14-22FCFE714A58}"
+        "PackageCode" = "8:{1022A9FA-66EC-4419-9FC5-7073B259F129}"
         "UpgradeCode" = "8:{113E6FD7-CCD5-42A5-92D9-072D781A59FD}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
@@ -1476,7 +1720,7 @@
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_A9414D1F70E642BD9DC137F5ECE93D75"
+            "Target" = "8:_ED04E83D4C7F4BBBB1DEB60CFCD9A5C3"
             "Folder" = "8:_9F0D9324BFF148189461B5F965E41F3B"
             "WorkingFolder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
             "Icon" = "8:"
@@ -1490,10 +1734,10 @@
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_1A3B247D53B74A72B29C7EBD0AE9F84A"
+            "Target" = "8:_C7CDE8873FA24B9FA912A43A55313442"
             "Folder" = "8:_9F0D9324BFF148189461B5F965E41F3B"
             "WorkingFolder" = "8:_8C18D85E057A4FE18F16A11CB227526B"
-            "Icon" = "8:"
+            "Icon" = "8:_03FC7BE5C30D4C0B9027DCCAABD84C7A"
             "Feature" = "8:"
             }
         }
@@ -1892,6 +2136,188 @@
         }
         "MergeModule"
         {
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_0662787F1EAA4D6B91CF0B38CE30CE80"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:TRUE"
+            "SourcePath" = "8:microsoft_vc90_crt_x86.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:TRUE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_36C4052F7C7F40C2AD1D7590E20EEF4A"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\ActiveX_Container.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_3B6A0DAF68D644DA83D5AECD9A2071A6"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:TRUE"
+            "SourcePath" = "8:policy_9_0_microsoft_vc90_mfc_x86.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:TRUE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_40190D2F25CA461384786481DBA86175"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\niMetaUtils.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_45A72BFA62674E39A2C16C87CDFFA4F2"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\instrsup.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_4B1EE0EDD120491EACDB0A137835BCA5"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:TRUE"
+            "SourcePath" = "8:microsoft_vc90_mfc_x86.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:TRUE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_6DF162AE99D14822BF2C23DE85382E37"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\NIMesaDLL.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_7336108D0099485B964173E6D9314A0A"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\IviPaths.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_7E3A8F3600AA4E9EAE688924710561A7"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\mkl.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_976968A1154E4C2086ADE8235E93220C"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\tdms.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_C2BBC4783A7B499D9A937A19CA6087A5"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\nianlys.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_DDB62B1939F24735ABC2538670922433"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "SourcePath" = "8:..\\template\\cvi stuff\\cvirte.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:FALSE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
+            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_EDADF2CE735A492F948006BD510C3C00"
+            {
+            "UseDynamicProperties" = "11:TRUE"
+            "IsDependency" = "11:TRUE"
+            "SourcePath" = "8:policy_9_0_microsoft_vc90_crt_x86.msm"
+                "Properties"
+                {
+                }
+            "LanguageId" = "3:0"
+            "Exclude" = "11:TRUE"
+            "Folder" = "8:"
+            "Feature" = "8:"
+            "IsolateTo" = "8:"
+            }
         }
         "ProjectOutput"
         {
