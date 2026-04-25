@@ -39,24 +39,6 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_210401C300DF4D2EA314BE4A29873248"
-        "OwnerKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_210401C300DF4D2EA314BE4A29873248"
-        "OwnerKey" = "8:_4AB3FAAC3D6D48AC88B219A2F9701EA2"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_210401C300DF4D2EA314BE4A29873248"
-        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_24DAF887C2344B3F943442567362C57C"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -165,12 +147,6 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_4AB3FAAC3D6D48AC88B219A2F9701EA2"
-        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_542C9A968EA34DA0931E1924BC90914A"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -191,12 +167,6 @@
         {
         "MsmKey" = "8:_633E065F56394EB884B6109F854F238B"
         "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_6435C774F9DB4AB895A1C88BE63CC2FA"
-        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -299,24 +269,6 @@
         {
         "MsmKey" = "8:_9DD5BF416E424CC48F2B1B66119B1C8F"
         "OwnerKey" = "8:_UNDEFINED"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A29CDEEE23E5448AAADCEEE09516668A"
-        "OwnerKey" = "8:_36C4052F7C7F40C2AD1D7590E20EEF4A"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A29CDEEE23E5448AAADCEEE09516668A"
-        "OwnerKey" = "8:_6435C774F9DB4AB895A1C88BE63CC2FA"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A29CDEEE23E5448AAADCEEE09516668A"
-        "OwnerKey" = "8:_6DF162AE99D14822BF2C23DE85382E37"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -1570,15 +1522,15 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:VMC-TestManager"
-        "ProductCode" = "8:{67F8F7C7-FE06-42A0-AA54-A4293F630740}"
-        "PackageCode" = "8:{D2FE3228-BEE4-4222-BC18-B456FD747D1F}"
+        "ProductCode" = "8:{AA8EFB7C-5E14-4EE4-9706-798F458D7BC6}"
+        "PackageCode" = "8:{5B7B9E92-59DE-4DB0-A816-955B974015E3}"
         "UpgradeCode" = "8:{113E6FD7-CCD5-42A5-92D9-072D781A59FD}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:TRUE"
-        "ProductVersion" = "8:6.0.4"
+        "ProductVersion" = "8:6.0.5"
         "Manufacturer" = "8:VMC Information Services"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -2115,20 +2067,6 @@
         }
         "MergeModule"
         {
-            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_210401C300DF4D2EA314BE4A29873248"
-            {
-            "UseDynamicProperties" = "11:TRUE"
-            "IsDependency" = "11:TRUE"
-            "SourcePath" = "8:microsoft_vc90_crt_x86.msm"
-                "Properties"
-                {
-                }
-            "LanguageId" = "3:0"
-            "Exclude" = "11:TRUE"
-            "Folder" = "8:"
-            "Feature" = "8:"
-            "IsolateTo" = "8:"
-            }
             "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_36C4052F7C7F40C2AD1D7590E20EEF4A"
             {
             "UseDynamicProperties" = "11:TRUE"
@@ -2167,34 +2105,6 @@
                 }
             "LanguageId" = "3:0"
             "Exclude" = "11:FALSE"
-            "Folder" = "8:"
-            "Feature" = "8:"
-            "IsolateTo" = "8:"
-            }
-            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_4AB3FAAC3D6D48AC88B219A2F9701EA2"
-            {
-            "UseDynamicProperties" = "11:TRUE"
-            "IsDependency" = "11:TRUE"
-            "SourcePath" = "8:policy_9_0_microsoft_vc90_crt_x86.msm"
-                "Properties"
-                {
-                }
-            "LanguageId" = "3:0"
-            "Exclude" = "11:TRUE"
-            "Folder" = "8:"
-            "Feature" = "8:"
-            "IsolateTo" = "8:"
-            }
-            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_6435C774F9DB4AB895A1C88BE63CC2FA"
-            {
-            "UseDynamicProperties" = "11:TRUE"
-            "IsDependency" = "11:TRUE"
-            "SourcePath" = "8:policy_9_0_microsoft_vc90_mfc_x86.msm"
-                "Properties"
-                {
-                }
-            "LanguageId" = "3:0"
-            "Exclude" = "11:TRUE"
             "Folder" = "8:"
             "Feature" = "8:"
             "IsolateTo" = "8:"
@@ -2251,20 +2161,6 @@
                 }
             "LanguageId" = "3:0"
             "Exclude" = "11:FALSE"
-            "Folder" = "8:"
-            "Feature" = "8:"
-            "IsolateTo" = "8:"
-            }
-            "{CEE29DC0-9FBA-4B99-8D47-5BC643D9B626}:_A29CDEEE23E5448AAADCEEE09516668A"
-            {
-            "UseDynamicProperties" = "11:TRUE"
-            "IsDependency" = "11:TRUE"
-            "SourcePath" = "8:microsoft_vc90_mfc_x86.msm"
-                "Properties"
-                {
-                }
-            "LanguageId" = "3:0"
-            "Exclude" = "11:TRUE"
             "Folder" = "8:"
             "Feature" = "8:"
             "IsolateTo" = "8:"
